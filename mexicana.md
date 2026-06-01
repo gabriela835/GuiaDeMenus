@@ -7,3 +7,8 @@ Platos Principales
 Tacos al Pastor: Tortillas de maíz rellenas de carne de cerdo marinada, piña y cebolla.
 Enchiladas: Tortillas rellenas de pollo, queso o carne, bañadas en salsa de chile.
 Pozole: Sopa tradicional preparada con maíz, carne y especias.
+
+Bebidas Recomendadas
+Agua fresca de horchata.
+Agua de jamaica.
+Tequila como bebida tradicional.
