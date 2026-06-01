@@ -12,3 +12,7 @@ Bebidas Recomendadas
 Agua fresca de horchata.
 Agua de jamaica.
 Tequila como bebida tradicional.
+
+Consejos
+Utiliza ingredientes frescos y tortillas recién hechas.
+Acompaña los platos con salsas y limón para realzar los sabores.
